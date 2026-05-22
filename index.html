@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu servidor MQTT</title>
+    <style>
+        #temp-box {
+            background-color: #fcc2fc82;
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        body {
+            background-image: url("assets/oi.jpg");
+            background-size: contain;
+            color: #E5FDD1;
+            font-family: arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            align-items: center;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid #86D293;
+            text-align: left;
+            padding: 8px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #86D293;
+        }
+
+        footer {
+            position: absolute;
+            bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="temp-box">
+        <h1>Temperatura no meu quarto 🛏️</h1>
+        <p>📍 Aracaju - SE</p>
+        <table>
+            <tr>
+                <th>🌡️ Temperatura</th>
+                <th>💧 Umidade</th>
+                <th>🥵 Sensação térmica</th>
+            </tr>
+            <tr>
+                <td id="t">Sem dados</td>
+                <td id="h">Sem dados</td>
+                <td id="hi">Sem dados</td>
+            </tr>
+        </table>
+        <p>🕗 Última atualização: <span id="last-update">Sem dados</span></p>
+    </div>
+    
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="script.js"></script>
+    
+    <footer>
+        Made with hate by Roney Diego
+    </footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+### Simple ESP8266 with DHT 22 temperature sensor sending data over MTQQ.
